@@ -1,0 +1,16 @@
+{
+	"name": "Rajni-Adf-project",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "0f6931e0-6b5f-40d6-8f15-7cd30e5eb722",
+		"tenantId": "b282a790-7041-4f02-a206-7d903a87eb82"
+	}
+}
